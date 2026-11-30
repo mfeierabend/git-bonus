@@ -1,0 +1,9 @@
+*   09c616c Merge feature, combine both greetings
+|\  
+| * 4ab907f Change greeting on mergeconf
+* | 7fe7beb Change greeting on main
+|/  
+* feb8460 Add author
+* f8a9277 Add project description
+* 2b040c1 Add greeting
+* bfcabd7 Initial commit
